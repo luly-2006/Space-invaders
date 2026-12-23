@@ -1,0 +1,2013 @@
+# depslib dependency file v1.0
+1792194595 source:c:\users\roble\onedrive\documentos\github\space-invader-\tp-topicos\main.c
+	<stdio.h>
+	<stdlib.h>
+	<time.h>
+	<SDL.h>
+	"Jugador.h"
+	"Juego.h"
+	"Macros.h"
+	"Graficos.h"
+	"Enemigos.h"
+	"Proyectil.h"
+	"Barrera.h"
+
+1789862186 source:c:\users\roble\onedrive\documentos\github\space-invader-\tp-topicos\tablero.c
+	<stdio.h>
+	<stdlib.h>
+	<conio.h>
+	"estructuras.h"
+	"tablero.h"
+
+1789860488 c:\users\roble\onedrive\documentos\github\space-invader-\tp-topicos\estructuras.h
+
+1789876072 c:\users\roble\onedrive\documentos\github\space-invader-\tp-topicos\tablero.h
+	"Jugador.h"
+	"Macros.h"
+
+1790095538 source:c:\users\ludmi\desktop\spaceinvaders\space-invader-\tp-topicos\tablero.c
+	<stdio.h>
+	<stdlib.h>
+	<conio.h>
+	"tablero.h"
+
+1789994153 c:\users\ludmi\desktop\spaceinvaders\space-invader-\tp-topicos\estructuras.h
+
+1789245513 D
+
+1789994153 c:\users\ludmi\desktop\spaceinvaders\space-invader-\tp-topicos\tablero.h
+	"Jugador.h"
+	"Macros.h"
+
+1793746081 source:c:\users\ludmi\desktop\spaceinvaders\space-invader-\tp-topicos\main.c
+	<stdio.h>
+	<stdlib.h>
+	<time.h>
+	<SDL.h>
+	"Jugador.h"
+	"Juego.h"
+	"Macros.h"
+	"Graficos.h"
+	"Enemigos.h"
+	"Proyectil.h"
+	"Barrera.h"
+
+1789254615 4fd777656ce1494f6dfc7f546336334679f50
+	<stdio.h>
+	<stdlib.h>
+	<conio.h>
+	"estructuras.h"
+	"tablero.h"
+	<stdio.h>
+	<stdlib.h>
+	"tablero.h"
+	"estructuras.h"
+
+1789862170 source:c:\users\roble\onedrive\documentos\github\space-invader-\tp-topicos\juegos.c
+	<stdio.h>
+	<stdlib.h>
+	<conio.h>
+	"estructuras.h"
+	"tablero.h"
+
+1790095531 source:c:\users\ludmi\desktop\spaceinvaders\space-invader-\tp-topicos\juegos.c
+	<stdio.h>
+	<stdlib.h>
+	<conio.h>
+	"tablero.h"
+
+1792191727 c:\users\roble\onedrive\documentos\github\space-invader-\tp-topicos\macros.h
+
+1792197824 c:\users\roble\onedrive\documentos\github\space-invader-\tp-topicos\jugador.h
+	"Macros.h"
+	<stdlib.h>
+
+1792197824 source:c:\users\roble\onedrive\documentos\github\space-invader-\tp-topicos\jugador.c
+	"Macros.h"
+	"Jugador.h"
+
+1792195980 c:\users\roble\onedrive\documentos\github\space-invader-\tp-topicos\enemigos.h
+	"Macros.h"
+	"Vector.h"
+	<stdlib.h>
+
+1790467357 c:\users\roble\onedrive\documentos\github\space-invader-\tp-topicos\proyectil.h
+	"Macros.h"
+	"Vector.h"
+
+1792201093 c:\users\roble\onedrive\documentos\github\space-invader-\tp-topicos\colision.h
+	"Macros.h"
+	"Enemigos.h"
+	"Proyectil.h"
+	"Barrera.h"
+	"Jugador.h"
+
+1792197953 c:\users\roble\onedrive\documentos\github\space-invader-\tp-topicos\barrera.h
+	"Macros.h"
+
+1792200382 c:\users\ludmi\desktop\spaceinvaders\space-invader-\tp-topicos\jugador.h
+	"Macros.h"
+	<stdlib.h>
+
+1792200382 c:\users\ludmi\desktop\spaceinvaders\space-invader-\tp-topicos\macros.h
+
+1792200382 source:c:\users\ludmi\desktop\spaceinvaders\space-invader-\tp-topicos\jugador.c
+	"Macros.h"
+	"Jugador.h"
+
+1792200381 c:\users\ludmi\desktop\spaceinvaders\space-invader-\tp-topicos\enemigos.h
+	"Macros.h"
+	"Vector.h"
+	<stdlib.h>
+
+1790477542 c:\users\ludmi\desktop\spaceinvaders\space-invader-\tp-topicos\proyectil.h
+	"Macros.h"
+	"Vector.h"
+
+1792450377 c:\users\ludmi\desktop\spaceinvaders\space-invader-\tp-topicos\colision.h
+	"Macros.h"
+	"Enemigos.h"
+	"Proyectil.h"
+	"Barrera.h"
+	"Jugador.h"
+
+1792200381 c:\users\ludmi\desktop\spaceinvaders\space-invader-\tp-topicos\barrera.h
+	"Macros.h"
+
+1792200381 source:c:\users\ludmi\desktop\spaceinvaders\space-invader-\tp-topicos\enemigos.c
+	"Enemigos.h"
+	"Macros.h"
+
+1792200382 source:c:\users\ludmi\desktop\spaceinvaders\space-invader-\tp-topicos\proyectil.c
+	<stdlib.h>
+	"Proyectil.h"
+	"Macros.h"
+
+1792200381 source:c:\users\ludmi\desktop\spaceinvaders\space-invader-\tp-topicos\barrera.c
+	<stdlib.h>
+	"Barrera.h"
+	"Macros.h"
+
+1792450924 source:c:\users\ludmi\desktop\spaceinvaders\space-invader-\tp-topicos\colision.c
+	<stdio.h>
+	"Macros.h"
+	"Colision.h"
+	"Vector.h"
+
+1792450006 source:c:\users\ludmi\desktop\spaceinvaders\space-invader-\tp-topicos\vector.c
+	<stdlib.h>
+	<string.h>
+	"Vector.h"
+
+1792450006 c:\users\ludmi\desktop\spaceinvaders\space-invader-\tp-topicos\vector.h
+
+1792197953 source:c:\users\roble\onedrive\documentos\github\space-invader-\tp-topicos\barrera.c
+	<stdlib.h>
+	"Barrera.h"
+	"Macros.h"
+
+1792371871 source:c:\users\roble\onedrive\documentos\github\space-invader-\tp-topicos\colision.c
+	<stdio.h>
+	"Macros.h"
+	"Colision.h"
+	"Vector.h"
+
+1792195980 source:c:\users\roble\onedrive\documentos\github\space-invader-\tp-topicos\enemigos.c
+	"Enemigos.h"
+	"Macros.h"
+
+1792195929 source:c:\users\roble\onedrive\documentos\github\space-invader-\tp-topicos\proyectil.c
+	<stdlib.h>
+	"Proyectil.h"
+	"Macros.h"
+
+1792372142 source:c:\users\roble\onedrive\documentos\github\space-invader-\tp-topicos\vector.c
+	<stdlib.h>
+	<string.h>
+	"Vector.h"
+
+1792372206 c:\users\roble\onedrive\documentos\github\space-invader-\tp-topicos\vector.h
+
+1792201156 source:c:\users\roble\onedrive\documentos\github\space-invader-\tp-topicos\juego.c
+	<stdlib.h>
+	<stdio.h>
+	"Macros.h"
+	"Juego.h"
+	"Colision.h"
+
+1792197993 source:c:\users\roble\onedrive\documentos\github\space-invader-\tp-topicos\graficos.c
+	<stdio.h>
+	"Graficos.h"
+	"Macros.h"
+
+1792197999 c:\users\roble\onedrive\documentos\github\space-invader-\tp-topicos\graficos.h
+	<SDL.h>
+	<SDL_ttf.h>
+	"Jugador.h"
+	"Enemigos.h"
+	"Proyectil.h"
+	"Barrera.h"
+	"Vector.h"
+
+1790453152 c:\users\roble\onedrive\documentos\github\space-invader-\tp-topicos\sdl2\include\sdl2\sdl.h
+	"SDL_main.h"
+	"SDL_stdinc.h"
+	"SDL_assert.h"
+	"SDL_atomic.h"
+	"SDL_audio.h"
+	"SDL_clipboard.h"
+	"SDL_cpuinfo.h"
+	"SDL_endian.h"
+	"SDL_error.h"
+	"SDL_events.h"
+	"SDL_filesystem.h"
+	"SDL_gamecontroller.h"
+	"SDL_guid.h"
+	"SDL_haptic.h"
+	"SDL_hidapi.h"
+	"SDL_hints.h"
+	"SDL_joystick.h"
+	"SDL_loadso.h"
+	"SDL_log.h"
+	"SDL_messagebox.h"
+	"SDL_metal.h"
+	"SDL_mutex.h"
+	"SDL_power.h"
+	"SDL_render.h"
+	"SDL_rwops.h"
+	"SDL_sensor.h"
+	"SDL_shape.h"
+	"SDL_system.h"
+	"SDL_thread.h"
+	"SDL_timer.h"
+	"SDL_version.h"
+	"SDL_video.h"
+	"SDL_locale.h"
+	"SDL_misc.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790453153 c:\users\roble\onedrive\documentos\github\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_main.h
+	"SDL_stdinc.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790453154 c:\users\roble\onedrive\documentos\github\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_stdinc.h
+	"SDL_config.h"
+	<sys/types.h>
+	<stdio.h>
+	<stdlib.h>
+	<stddef.h>
+	<stdarg.h>
+	<stdlib.h>
+	<malloc.h>
+	<stddef.h>
+	<stdarg.h>
+	<memory.h>
+	<string.h>
+	<strings.h>
+	<wchar.h>
+	<inttypes.h>
+	<stdint.h>
+	<ctype.h>
+	<math.h>
+	<float.h>
+	<alloca.h>
+	<malloc.h>
+	<malloc.h>
+	<malloc.h>
+	<stdlib.h>
+	<sal.h>
+	"begin_code.h"
+	<stdlib.h>
+	<string.h>
+	<stdio.h>
+	"close_code.h"
+
+1790453152 c:\users\roble\onedrive\documentos\github\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_config.h
+	"SDL_platform.h"
+	<winsdkver.h>
+	<sdkddkver.h>
+
+1790453153 c:\users\roble\onedrive\documentos\github\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_platform.h
+	<AvailabilityMacros.h>
+	<TargetConditionals.h>
+	<TargetConditionals.h>
+	<winapifamily.h>
+	"begin_code.h"
+	"close_code.h"
+
+1790453152 c:\users\roble\onedrive\documentos\github\space-invader-\tp-topicos\sdl2\include\sdl2\begin_code.h
+
+1790453152 c:\users\roble\onedrive\documentos\github\space-invader-\tp-topicos\sdl2\include\sdl2\close_code.h
+
+1790453152 c:\users\roble\onedrive\documentos\github\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_assert.h
+	"SDL_stdinc.h"
+	"begin_code.h"
+	<signal.h>
+	"close_code.h"
+
+1790453152 c:\users\roble\onedrive\documentos\github\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_atomic.h
+	"SDL_stdinc.h"
+	"SDL_platform.h"
+	"begin_code.h"
+	<sys/cpuinline.h>
+	<mbarrier.h>
+	"close_code.h"
+
+1790453152 c:\users\roble\onedrive\documentos\github\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_audio.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"SDL_endian.h"
+	"SDL_mutex.h"
+	"SDL_thread.h"
+	"SDL_rwops.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790453152 c:\users\roble\onedrive\documentos\github\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_error.h
+	"SDL_stdinc.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790453152 c:\users\roble\onedrive\documentos\github\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_endian.h
+	"SDL_stdinc.h"
+	<intrin.h>
+	<endian.h>
+	<endian.h>
+	<sys/endian.h>
+	"begin_code.h"
+	"close_code.h"
+
+1790453153 c:\users\roble\onedrive\documentos\github\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_mutex.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790453154 c:\users\roble\onedrive\documentos\github\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_thread.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"SDL_atomic.h"
+	"SDL_mutex.h"
+	<process.h>
+	<process.h>
+	<stdlib.h>
+	"begin_code.h"
+	"close_code.h"
+
+1790453154 c:\users\roble\onedrive\documentos\github\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_rwops.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790453152 c:\users\roble\onedrive\documentos\github\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_clipboard.h
+	"SDL_stdinc.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790453152 c:\users\roble\onedrive\documentos\github\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_cpuinfo.h
+	"SDL_stdinc.h"
+	<intrin.h>
+	<intrin.h>
+	<arm_neon.h>
+	<altivec.h>
+	<arm_neon.h>
+	<armintr.h>
+	<arm_neon.h>
+	<arm64intr.h>
+	<arm64_neon.h>
+	<mm3dnow.h>
+	<lsxintrin.h>
+	<lasxintrin.h>
+	<immintrin.h>
+	<mmintrin.h>
+	<xmmintrin.h>
+	<emmintrin.h>
+	<pmmintrin.h>
+	"begin_code.h"
+	"close_code.h"
+
+1790453152 c:\users\roble\onedrive\documentos\github\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_events.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"SDL_video.h"
+	"SDL_keyboard.h"
+	"SDL_mouse.h"
+	"SDL_joystick.h"
+	"SDL_gamecontroller.h"
+	"SDL_quit.h"
+	"SDL_gesture.h"
+	"SDL_touch.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790453155 c:\users\roble\onedrive\documentos\github\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_video.h
+	"SDL_stdinc.h"
+	"SDL_pixels.h"
+	"SDL_rect.h"
+	"SDL_surface.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790453153 c:\users\roble\onedrive\documentos\github\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_pixels.h
+	"SDL_stdinc.h"
+	"SDL_endian.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790453153 c:\users\roble\onedrive\documentos\github\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_rect.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"SDL_pixels.h"
+	"SDL_rwops.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790453154 c:\users\roble\onedrive\documentos\github\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_surface.h
+	"SDL_stdinc.h"
+	"SDL_pixels.h"
+	"SDL_rect.h"
+	"SDL_blendmode.h"
+	"SDL_rwops.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790453152 c:\users\roble\onedrive\documentos\github\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_blendmode.h
+	"begin_code.h"
+	"close_code.h"
+
+1790453153 c:\users\roble\onedrive\documentos\github\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_keyboard.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"SDL_keycode.h"
+	"SDL_video.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790453153 c:\users\roble\onedrive\documentos\github\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_keycode.h
+	"SDL_stdinc.h"
+	"SDL_scancode.h"
+
+1790453154 c:\users\roble\onedrive\documentos\github\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_scancode.h
+	"SDL_stdinc.h"
+
+1790453153 c:\users\roble\onedrive\documentos\github\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_mouse.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"SDL_video.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790453153 c:\users\roble\onedrive\documentos\github\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_joystick.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"SDL_guid.h"
+	"SDL_mutex.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790453153 c:\users\roble\onedrive\documentos\github\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_guid.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790453152 c:\users\roble\onedrive\documentos\github\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_gamecontroller.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"SDL_rwops.h"
+	"SDL_sensor.h"
+	"SDL_joystick.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790453154 c:\users\roble\onedrive\documentos\github\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_sensor.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790453153 c:\users\roble\onedrive\documentos\github\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_quit.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+
+1790453153 c:\users\roble\onedrive\documentos\github\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_gesture.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"SDL_video.h"
+	"SDL_touch.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790453155 c:\users\roble\onedrive\documentos\github\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_touch.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"SDL_video.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790453152 c:\users\roble\onedrive\documentos\github\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_filesystem.h
+	"SDL_stdinc.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790453153 c:\users\roble\onedrive\documentos\github\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_haptic.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"SDL_joystick.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790453153 c:\users\roble\onedrive\documentos\github\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_hidapi.h
+	"SDL_stdinc.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790453153 c:\users\roble\onedrive\documentos\github\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_hints.h
+	"SDL_stdinc.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790453153 c:\users\roble\onedrive\documentos\github\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_loadso.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790453153 c:\users\roble\onedrive\documentos\github\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_log.h
+	"SDL_stdinc.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790453153 c:\users\roble\onedrive\documentos\github\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_messagebox.h
+	"SDL_stdinc.h"
+	"SDL_video.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790453153 c:\users\roble\onedrive\documentos\github\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_metal.h
+	"SDL_video.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790453153 c:\users\roble\onedrive\documentos\github\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_power.h
+	"SDL_stdinc.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790453154 c:\users\roble\onedrive\documentos\github\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_render.h
+	"SDL_stdinc.h"
+	"SDL_rect.h"
+	"SDL_video.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790453154 c:\users\roble\onedrive\documentos\github\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_shape.h
+	"SDL_stdinc.h"
+	"SDL_pixels.h"
+	"SDL_rect.h"
+	"SDL_surface.h"
+	"SDL_video.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790453154 c:\users\roble\onedrive\documentos\github\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_system.h
+	"SDL_stdinc.h"
+	"SDL_keyboard.h"
+	"SDL_render.h"
+	"SDL_video.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790453154 c:\users\roble\onedrive\documentos\github\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_timer.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790453155 c:\users\roble\onedrive\documentos\github\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_version.h
+	"SDL_stdinc.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790453153 c:\users\roble\onedrive\documentos\github\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_locale.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790453153 c:\users\roble\onedrive\documentos\github\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_misc.h
+	"SDL_stdinc.h"
+	"begin_code.h"
+	"close_code.h"
+
+1792197522 c:\users\roble\onedrive\documentos\github\space-invader-\tp-topicos\juego.h
+	<SDL.h>
+	"Jugador.h"
+	"Enemigos.h"
+	"Proyectil.h"
+	"Barrera.h"
+	"Vector.h"
+
+1792200381 source:c:\users\ludmi\desktop\spaceinvaders\space-invader-\tp-topicos\graficos.c
+	<stdio.h>
+	"Graficos.h"
+	"Macros.h"
+
+1792200382 c:\users\ludmi\desktop\spaceinvaders\space-invader-\tp-topicos\graficos.h
+	<SDL.h>
+	<SDL_ttf.h>
+	"Jugador.h"
+	"Enemigos.h"
+	"Proyectil.h"
+	"Barrera.h"
+	"Vector.h"
+
+1790477542 c:\users\ludmi\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl.h
+	"SDL_main.h"
+	"SDL_stdinc.h"
+	"SDL_assert.h"
+	"SDL_atomic.h"
+	"SDL_audio.h"
+	"SDL_clipboard.h"
+	"SDL_cpuinfo.h"
+	"SDL_endian.h"
+	"SDL_error.h"
+	"SDL_events.h"
+	"SDL_filesystem.h"
+	"SDL_gamecontroller.h"
+	"SDL_guid.h"
+	"SDL_haptic.h"
+	"SDL_hidapi.h"
+	"SDL_hints.h"
+	"SDL_joystick.h"
+	"SDL_loadso.h"
+	"SDL_log.h"
+	"SDL_messagebox.h"
+	"SDL_metal.h"
+	"SDL_mutex.h"
+	"SDL_power.h"
+	"SDL_render.h"
+	"SDL_rwops.h"
+	"SDL_sensor.h"
+	"SDL_shape.h"
+	"SDL_system.h"
+	"SDL_thread.h"
+	"SDL_timer.h"
+	"SDL_version.h"
+	"SDL_video.h"
+	"SDL_locale.h"
+	"SDL_misc.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_main.h
+	"SDL_stdinc.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_stdinc.h
+	"SDL_config.h"
+	<sys/types.h>
+	<stdio.h>
+	<stdlib.h>
+	<stddef.h>
+	<stdarg.h>
+	<stdlib.h>
+	<malloc.h>
+	<stddef.h>
+	<stdarg.h>
+	<memory.h>
+	<string.h>
+	<strings.h>
+	<wchar.h>
+	<inttypes.h>
+	<stdint.h>
+	<ctype.h>
+	<math.h>
+	<float.h>
+	<alloca.h>
+	<malloc.h>
+	<malloc.h>
+	<malloc.h>
+	<stdlib.h>
+	<sal.h>
+	"begin_code.h"
+	<stdlib.h>
+	<string.h>
+	<stdio.h>
+	"close_code.h"
+
+1790477542 c:\users\ludmi\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_config.h
+	"SDL_platform.h"
+	<winsdkver.h>
+	<sdkddkver.h>
+
+1790477542 c:\users\ludmi\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_platform.h
+	<AvailabilityMacros.h>
+	<TargetConditionals.h>
+	<TargetConditionals.h>
+	<winapifamily.h>
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\begin_code.h
+
+1790477542 c:\users\ludmi\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\close_code.h
+
+1790477542 c:\users\ludmi\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_assert.h
+	"SDL_stdinc.h"
+	"begin_code.h"
+	<signal.h>
+	"close_code.h"
+
+1790477542 c:\users\ludmi\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_atomic.h
+	"SDL_stdinc.h"
+	"SDL_platform.h"
+	"begin_code.h"
+	<sys/cpuinline.h>
+	<mbarrier.h>
+	"close_code.h"
+
+1790477542 c:\users\ludmi\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_audio.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"SDL_endian.h"
+	"SDL_mutex.h"
+	"SDL_thread.h"
+	"SDL_rwops.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_error.h
+	"SDL_stdinc.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_endian.h
+	"SDL_stdinc.h"
+	<intrin.h>
+	<endian.h>
+	<endian.h>
+	<sys/endian.h>
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_mutex.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_thread.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"SDL_atomic.h"
+	"SDL_mutex.h"
+	<process.h>
+	<process.h>
+	<stdlib.h>
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_rwops.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_clipboard.h
+	"SDL_stdinc.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_cpuinfo.h
+	"SDL_stdinc.h"
+	<intrin.h>
+	<intrin.h>
+	<arm_neon.h>
+	<altivec.h>
+	<arm_neon.h>
+	<armintr.h>
+	<arm_neon.h>
+	<arm64intr.h>
+	<arm64_neon.h>
+	<mm3dnow.h>
+	<lsxintrin.h>
+	<lasxintrin.h>
+	<immintrin.h>
+	<mmintrin.h>
+	<xmmintrin.h>
+	<emmintrin.h>
+	<pmmintrin.h>
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_events.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"SDL_video.h"
+	"SDL_keyboard.h"
+	"SDL_mouse.h"
+	"SDL_joystick.h"
+	"SDL_gamecontroller.h"
+	"SDL_quit.h"
+	"SDL_gesture.h"
+	"SDL_touch.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_video.h
+	"SDL_stdinc.h"
+	"SDL_pixels.h"
+	"SDL_rect.h"
+	"SDL_surface.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_pixels.h
+	"SDL_stdinc.h"
+	"SDL_endian.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_rect.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"SDL_pixels.h"
+	"SDL_rwops.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_surface.h
+	"SDL_stdinc.h"
+	"SDL_pixels.h"
+	"SDL_rect.h"
+	"SDL_blendmode.h"
+	"SDL_rwops.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_blendmode.h
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_keyboard.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"SDL_keycode.h"
+	"SDL_video.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_keycode.h
+	"SDL_stdinc.h"
+	"SDL_scancode.h"
+
+1790477542 c:\users\ludmi\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_scancode.h
+	"SDL_stdinc.h"
+
+1790477542 c:\users\ludmi\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_mouse.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"SDL_video.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_joystick.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"SDL_guid.h"
+	"SDL_mutex.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_guid.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_gamecontroller.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"SDL_rwops.h"
+	"SDL_sensor.h"
+	"SDL_joystick.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_sensor.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_quit.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+
+1790477542 c:\users\ludmi\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_gesture.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"SDL_video.h"
+	"SDL_touch.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_touch.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"SDL_video.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_filesystem.h
+	"SDL_stdinc.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_haptic.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"SDL_joystick.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_hidapi.h
+	"SDL_stdinc.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_hints.h
+	"SDL_stdinc.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_loadso.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_log.h
+	"SDL_stdinc.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_messagebox.h
+	"SDL_stdinc.h"
+	"SDL_video.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_metal.h
+	"SDL_video.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_power.h
+	"SDL_stdinc.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_render.h
+	"SDL_stdinc.h"
+	"SDL_rect.h"
+	"SDL_video.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_shape.h
+	"SDL_stdinc.h"
+	"SDL_pixels.h"
+	"SDL_rect.h"
+	"SDL_surface.h"
+	"SDL_video.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_system.h
+	"SDL_stdinc.h"
+	"SDL_keyboard.h"
+	"SDL_render.h"
+	"SDL_video.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_timer.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_version.h
+	"SDL_stdinc.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_locale.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_misc.h
+	"SDL_stdinc.h"
+	"begin_code.h"
+	"close_code.h"
+
+1793746376 source:c:\users\ludmi\desktop\spaceinvaders\space-invader-\tp-topicos\juego.c
+	<stdlib.h>
+	<stdio.h>
+	"Macros.h"
+	"Juego.h"
+	"Colision.h"
+
+1793746060 c:\users\ludmi\desktop\spaceinvaders\space-invader-\tp-topicos\juego.h
+	<SDL.h>
+	"Jugador.h"
+	"Enemigos.h"
+	"Proyectil.h"
+	"Barrera.h"
+	"Vector.h"
+
+1790540922 c:\users\ludmi\desktop\spaceinvaders\space-invader-\tp-topicos\sdl_ttf\include\sdl2\sdl_ttf.h
+	"SDL.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790706442 c:\users\roble\onedrive\documentos\github\space-invader-\tp-topicos\sdl_ttf\include\sdl2\sdl_ttf.h
+	"SDL.h"
+	"begin_code.h"
+	"close_code.h"
+
+1792200381 source:c:\users\ludmi\onedrive\desktop\spaceinvaders\space-invader-\tp-topicos\barrera.c
+	<stdlib.h>
+	"Barrera.h"
+	"Macros.h"
+
+1792200381 c:\users\ludmi\onedrive\desktop\spaceinvaders\space-invader-\tp-topicos\barrera.h
+	"Macros.h"
+
+1792200382 c:\users\ludmi\onedrive\desktop\spaceinvaders\space-invader-\tp-topicos\macros.h
+
+1792450924 source:c:\users\ludmi\onedrive\desktop\spaceinvaders\space-invader-\tp-topicos\colision.c
+	<stdio.h>
+	"Macros.h"
+	"Colision.h"
+	"Vector.h"
+
+1792450377 c:\users\ludmi\onedrive\desktop\spaceinvaders\space-invader-\tp-topicos\colision.h
+	"Macros.h"
+	"Enemigos.h"
+	"Proyectil.h"
+	"Barrera.h"
+	"Jugador.h"
+
+1792200381 c:\users\ludmi\onedrive\desktop\spaceinvaders\space-invader-\tp-topicos\enemigos.h
+	"Macros.h"
+	"Vector.h"
+	<stdlib.h>
+
+1792450006 c:\users\ludmi\onedrive\desktop\spaceinvaders\space-invader-\tp-topicos\vector.h
+
+1790477542 c:\users\ludmi\onedrive\desktop\spaceinvaders\space-invader-\tp-topicos\proyectil.h
+	"Macros.h"
+	"Vector.h"
+
+1792200382 c:\users\ludmi\onedrive\desktop\spaceinvaders\space-invader-\tp-topicos\jugador.h
+	"Macros.h"
+	<stdlib.h>
+
+1792200381 source:c:\users\ludmi\onedrive\desktop\spaceinvaders\space-invader-\tp-topicos\enemigos.c
+	"Enemigos.h"
+	"Macros.h"
+
+1792200381 source:c:\users\ludmi\onedrive\desktop\spaceinvaders\space-invader-\tp-topicos\graficos.c
+	<stdio.h>
+	"Graficos.h"
+	"Macros.h"
+
+1792200382 c:\users\ludmi\onedrive\desktop\spaceinvaders\space-invader-\tp-topicos\graficos.h
+	<SDL.h>
+	<SDL_ttf.h>
+	"Jugador.h"
+	"Enemigos.h"
+	"Proyectil.h"
+	"Barrera.h"
+	"Vector.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl.h
+	"SDL_main.h"
+	"SDL_stdinc.h"
+	"SDL_assert.h"
+	"SDL_atomic.h"
+	"SDL_audio.h"
+	"SDL_clipboard.h"
+	"SDL_cpuinfo.h"
+	"SDL_endian.h"
+	"SDL_error.h"
+	"SDL_events.h"
+	"SDL_filesystem.h"
+	"SDL_gamecontroller.h"
+	"SDL_guid.h"
+	"SDL_haptic.h"
+	"SDL_hidapi.h"
+	"SDL_hints.h"
+	"SDL_joystick.h"
+	"SDL_loadso.h"
+	"SDL_log.h"
+	"SDL_messagebox.h"
+	"SDL_metal.h"
+	"SDL_mutex.h"
+	"SDL_power.h"
+	"SDL_render.h"
+	"SDL_rwops.h"
+	"SDL_sensor.h"
+	"SDL_shape.h"
+	"SDL_system.h"
+	"SDL_thread.h"
+	"SDL_timer.h"
+	"SDL_version.h"
+	"SDL_video.h"
+	"SDL_locale.h"
+	"SDL_misc.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_main.h
+	"SDL_stdinc.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_stdinc.h
+	"SDL_config.h"
+	<sys/types.h>
+	<stdio.h>
+	<stdlib.h>
+	<stddef.h>
+	<stdarg.h>
+	<stdlib.h>
+	<malloc.h>
+	<stddef.h>
+	<stdarg.h>
+	<memory.h>
+	<string.h>
+	<strings.h>
+	<wchar.h>
+	<inttypes.h>
+	<stdint.h>
+	<ctype.h>
+	<math.h>
+	<float.h>
+	<alloca.h>
+	<malloc.h>
+	<malloc.h>
+	<malloc.h>
+	<stdlib.h>
+	<sal.h>
+	"begin_code.h"
+	<stdlib.h>
+	<string.h>
+	<stdio.h>
+	"close_code.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_config.h
+	"SDL_platform.h"
+	<winsdkver.h>
+	<sdkddkver.h>
+
+1790477542 c:\users\ludmi\onedrive\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_platform.h
+	<AvailabilityMacros.h>
+	<TargetConditionals.h>
+	<TargetConditionals.h>
+	<winapifamily.h>
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\begin_code.h
+
+1790477542 c:\users\ludmi\onedrive\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\close_code.h
+
+1790477542 c:\users\ludmi\onedrive\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_assert.h
+	"SDL_stdinc.h"
+	"begin_code.h"
+	<signal.h>
+	"close_code.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_atomic.h
+	"SDL_stdinc.h"
+	"SDL_platform.h"
+	"begin_code.h"
+	<sys/cpuinline.h>
+	<mbarrier.h>
+	"close_code.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_audio.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"SDL_endian.h"
+	"SDL_mutex.h"
+	"SDL_thread.h"
+	"SDL_rwops.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_error.h
+	"SDL_stdinc.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_endian.h
+	"SDL_stdinc.h"
+	<intrin.h>
+	<endian.h>
+	<endian.h>
+	<sys/endian.h>
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_mutex.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_thread.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"SDL_atomic.h"
+	"SDL_mutex.h"
+	<process.h>
+	<process.h>
+	<stdlib.h>
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_rwops.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_clipboard.h
+	"SDL_stdinc.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_cpuinfo.h
+	"SDL_stdinc.h"
+	<intrin.h>
+	<intrin.h>
+	<arm_neon.h>
+	<altivec.h>
+	<arm_neon.h>
+	<armintr.h>
+	<arm_neon.h>
+	<arm64intr.h>
+	<arm64_neon.h>
+	<mm3dnow.h>
+	<lsxintrin.h>
+	<lasxintrin.h>
+	<immintrin.h>
+	<mmintrin.h>
+	<xmmintrin.h>
+	<emmintrin.h>
+	<pmmintrin.h>
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_events.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"SDL_video.h"
+	"SDL_keyboard.h"
+	"SDL_mouse.h"
+	"SDL_joystick.h"
+	"SDL_gamecontroller.h"
+	"SDL_quit.h"
+	"SDL_gesture.h"
+	"SDL_touch.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_video.h
+	"SDL_stdinc.h"
+	"SDL_pixels.h"
+	"SDL_rect.h"
+	"SDL_surface.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_pixels.h
+	"SDL_stdinc.h"
+	"SDL_endian.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_rect.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"SDL_pixels.h"
+	"SDL_rwops.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_surface.h
+	"SDL_stdinc.h"
+	"SDL_pixels.h"
+	"SDL_rect.h"
+	"SDL_blendmode.h"
+	"SDL_rwops.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_blendmode.h
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_keyboard.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"SDL_keycode.h"
+	"SDL_video.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_keycode.h
+	"SDL_stdinc.h"
+	"SDL_scancode.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_scancode.h
+	"SDL_stdinc.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_mouse.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"SDL_video.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_joystick.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"SDL_guid.h"
+	"SDL_mutex.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_guid.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_gamecontroller.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"SDL_rwops.h"
+	"SDL_sensor.h"
+	"SDL_joystick.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_sensor.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_quit.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_gesture.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"SDL_video.h"
+	"SDL_touch.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_touch.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"SDL_video.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_filesystem.h
+	"SDL_stdinc.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_haptic.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"SDL_joystick.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_hidapi.h
+	"SDL_stdinc.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_hints.h
+	"SDL_stdinc.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_loadso.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_log.h
+	"SDL_stdinc.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_messagebox.h
+	"SDL_stdinc.h"
+	"SDL_video.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_metal.h
+	"SDL_video.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_power.h
+	"SDL_stdinc.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_render.h
+	"SDL_stdinc.h"
+	"SDL_rect.h"
+	"SDL_video.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_shape.h
+	"SDL_stdinc.h"
+	"SDL_pixels.h"
+	"SDL_rect.h"
+	"SDL_surface.h"
+	"SDL_video.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_system.h
+	"SDL_stdinc.h"
+	"SDL_keyboard.h"
+	"SDL_render.h"
+	"SDL_video.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_timer.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_version.h
+	"SDL_stdinc.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_locale.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\spaceinvaders\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_misc.h
+	"SDL_stdinc.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790540922 c:\users\ludmi\onedrive\desktop\spaceinvaders\space-invader-\tp-topicos\sdl_ttf\include\sdl2\sdl_ttf.h
+	"SDL.h"
+	"begin_code.h"
+	"close_code.h"
+
+1792200382 source:c:\users\ludmi\onedrive\desktop\spaceinvaders\space-invader-\tp-topicos\jugador.c
+	"Macros.h"
+	"Jugador.h"
+
+1792200382 source:c:\users\ludmi\onedrive\desktop\spaceinvaders\space-invader-\tp-topicos\proyectil.c
+	<stdlib.h>
+	"Proyectil.h"
+	"Macros.h"
+
+1792450006 source:c:\users\ludmi\onedrive\desktop\spaceinvaders\space-invader-\tp-topicos\vector.c
+	<stdlib.h>
+	<string.h>
+	"Vector.h"
+
+1792200381 source:c:\users\ludmi\onedrive\desktop\escudo protector\space-invader-\tp-topicos\barrera.c
+	<stdlib.h>
+	"Barrera.h"
+	"Macros.h"
+
+1792200381 c:\users\ludmi\onedrive\desktop\escudo protector\space-invader-\tp-topicos\barrera.h
+	"Macros.h"
+
+1792200382 c:\users\ludmi\onedrive\desktop\escudo protector\space-invader-\tp-topicos\macros.h
+
+1792450924 source:c:\users\ludmi\onedrive\desktop\escudo protector\space-invader-\tp-topicos\colision.c
+	<stdio.h>
+	"Macros.h"
+	"Colision.h"
+	"Vector.h"
+
+1792450377 c:\users\ludmi\onedrive\desktop\escudo protector\space-invader-\tp-topicos\colision.h
+	"Macros.h"
+	"Enemigos.h"
+	"Proyectil.h"
+	"Barrera.h"
+	"Jugador.h"
+
+1792200381 c:\users\ludmi\onedrive\desktop\escudo protector\space-invader-\tp-topicos\enemigos.h
+	"Macros.h"
+	"Vector.h"
+	<stdlib.h>
+
+1792450006 c:\users\ludmi\onedrive\desktop\escudo protector\space-invader-\tp-topicos\vector.h
+
+1790477542 c:\users\ludmi\onedrive\desktop\escudo protector\space-invader-\tp-topicos\proyectil.h
+	"Macros.h"
+	"Vector.h"
+
+1795473714 c:\users\ludmi\onedrive\desktop\escudo protector\space-invader-\tp-topicos\jugador.h
+	"Macros.h"
+	<stdlib.h>
+
+1792200381 source:c:\users\ludmi\onedrive\desktop\escudo protector\space-invader-\tp-topicos\enemigos.c
+	"Enemigos.h"
+	"Macros.h"
+
+1792200381 source:c:\users\ludmi\onedrive\desktop\escudo protector\space-invader-\tp-topicos\graficos.c
+	<stdio.h>
+	"Graficos.h"
+	"Macros.h"
+
+1792200382 c:\users\ludmi\onedrive\desktop\escudo protector\space-invader-\tp-topicos\graficos.h
+	<SDL.h>
+	<SDL_ttf.h>
+	"Jugador.h"
+	"Enemigos.h"
+	"Proyectil.h"
+	"Barrera.h"
+	"Vector.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\escudo protector\space-invader-\tp-topicos\sdl2\include\sdl2\sdl.h
+	"SDL_main.h"
+	"SDL_stdinc.h"
+	"SDL_assert.h"
+	"SDL_atomic.h"
+	"SDL_audio.h"
+	"SDL_clipboard.h"
+	"SDL_cpuinfo.h"
+	"SDL_endian.h"
+	"SDL_error.h"
+	"SDL_events.h"
+	"SDL_filesystem.h"
+	"SDL_gamecontroller.h"
+	"SDL_guid.h"
+	"SDL_haptic.h"
+	"SDL_hidapi.h"
+	"SDL_hints.h"
+	"SDL_joystick.h"
+	"SDL_loadso.h"
+	"SDL_log.h"
+	"SDL_messagebox.h"
+	"SDL_metal.h"
+	"SDL_mutex.h"
+	"SDL_power.h"
+	"SDL_render.h"
+	"SDL_rwops.h"
+	"SDL_sensor.h"
+	"SDL_shape.h"
+	"SDL_system.h"
+	"SDL_thread.h"
+	"SDL_timer.h"
+	"SDL_version.h"
+	"SDL_video.h"
+	"SDL_locale.h"
+	"SDL_misc.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\escudo protector\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_main.h
+	"SDL_stdinc.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\escudo protector\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_stdinc.h
+	"SDL_config.h"
+	<sys/types.h>
+	<stdio.h>
+	<stdlib.h>
+	<stddef.h>
+	<stdarg.h>
+	<stdlib.h>
+	<malloc.h>
+	<stddef.h>
+	<stdarg.h>
+	<memory.h>
+	<string.h>
+	<strings.h>
+	<wchar.h>
+	<inttypes.h>
+	<stdint.h>
+	<ctype.h>
+	<math.h>
+	<float.h>
+	<alloca.h>
+	<malloc.h>
+	<malloc.h>
+	<malloc.h>
+	<stdlib.h>
+	<sal.h>
+	"begin_code.h"
+	<stdlib.h>
+	<string.h>
+	<stdio.h>
+	"close_code.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\escudo protector\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_config.h
+	"SDL_platform.h"
+	<winsdkver.h>
+	<sdkddkver.h>
+
+1790477542 c:\users\ludmi\onedrive\desktop\escudo protector\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_platform.h
+	<AvailabilityMacros.h>
+	<TargetConditionals.h>
+	<TargetConditionals.h>
+	<winapifamily.h>
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\escudo protector\space-invader-\tp-topicos\sdl2\include\sdl2\begin_code.h
+
+1790477542 c:\users\ludmi\onedrive\desktop\escudo protector\space-invader-\tp-topicos\sdl2\include\sdl2\close_code.h
+
+1790477542 c:\users\ludmi\onedrive\desktop\escudo protector\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_assert.h
+	"SDL_stdinc.h"
+	"begin_code.h"
+	<signal.h>
+	"close_code.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\escudo protector\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_atomic.h
+	"SDL_stdinc.h"
+	"SDL_platform.h"
+	"begin_code.h"
+	<sys/cpuinline.h>
+	<mbarrier.h>
+	"close_code.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\escudo protector\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_audio.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"SDL_endian.h"
+	"SDL_mutex.h"
+	"SDL_thread.h"
+	"SDL_rwops.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\escudo protector\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_error.h
+	"SDL_stdinc.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\escudo protector\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_endian.h
+	"SDL_stdinc.h"
+	<intrin.h>
+	<endian.h>
+	<endian.h>
+	<sys/endian.h>
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\escudo protector\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_mutex.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\escudo protector\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_thread.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"SDL_atomic.h"
+	"SDL_mutex.h"
+	<process.h>
+	<process.h>
+	<stdlib.h>
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\escudo protector\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_rwops.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\escudo protector\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_clipboard.h
+	"SDL_stdinc.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\escudo protector\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_cpuinfo.h
+	"SDL_stdinc.h"
+	<intrin.h>
+	<intrin.h>
+	<arm_neon.h>
+	<altivec.h>
+	<arm_neon.h>
+	<armintr.h>
+	<arm_neon.h>
+	<arm64intr.h>
+	<arm64_neon.h>
+	<mm3dnow.h>
+	<lsxintrin.h>
+	<lasxintrin.h>
+	<immintrin.h>
+	<mmintrin.h>
+	<xmmintrin.h>
+	<emmintrin.h>
+	<pmmintrin.h>
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\escudo protector\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_events.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"SDL_video.h"
+	"SDL_keyboard.h"
+	"SDL_mouse.h"
+	"SDL_joystick.h"
+	"SDL_gamecontroller.h"
+	"SDL_quit.h"
+	"SDL_gesture.h"
+	"SDL_touch.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\escudo protector\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_video.h
+	"SDL_stdinc.h"
+	"SDL_pixels.h"
+	"SDL_rect.h"
+	"SDL_surface.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\escudo protector\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_pixels.h
+	"SDL_stdinc.h"
+	"SDL_endian.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\escudo protector\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_rect.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"SDL_pixels.h"
+	"SDL_rwops.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\escudo protector\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_surface.h
+	"SDL_stdinc.h"
+	"SDL_pixels.h"
+	"SDL_rect.h"
+	"SDL_blendmode.h"
+	"SDL_rwops.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\escudo protector\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_blendmode.h
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\escudo protector\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_keyboard.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"SDL_keycode.h"
+	"SDL_video.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\escudo protector\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_keycode.h
+	"SDL_stdinc.h"
+	"SDL_scancode.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\escudo protector\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_scancode.h
+	"SDL_stdinc.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\escudo protector\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_mouse.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"SDL_video.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\escudo protector\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_joystick.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"SDL_guid.h"
+	"SDL_mutex.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\escudo protector\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_guid.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\escudo protector\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_gamecontroller.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"SDL_rwops.h"
+	"SDL_sensor.h"
+	"SDL_joystick.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\escudo protector\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_sensor.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\escudo protector\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_quit.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\escudo protector\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_gesture.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"SDL_video.h"
+	"SDL_touch.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\escudo protector\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_touch.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"SDL_video.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\escudo protector\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_filesystem.h
+	"SDL_stdinc.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\escudo protector\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_haptic.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"SDL_joystick.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\escudo protector\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_hidapi.h
+	"SDL_stdinc.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\escudo protector\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_hints.h
+	"SDL_stdinc.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\escudo protector\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_loadso.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\escudo protector\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_log.h
+	"SDL_stdinc.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\escudo protector\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_messagebox.h
+	"SDL_stdinc.h"
+	"SDL_video.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\escudo protector\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_metal.h
+	"SDL_video.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\escudo protector\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_power.h
+	"SDL_stdinc.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\escudo protector\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_render.h
+	"SDL_stdinc.h"
+	"SDL_rect.h"
+	"SDL_video.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\escudo protector\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_shape.h
+	"SDL_stdinc.h"
+	"SDL_pixels.h"
+	"SDL_rect.h"
+	"SDL_surface.h"
+	"SDL_video.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\escudo protector\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_system.h
+	"SDL_stdinc.h"
+	"SDL_keyboard.h"
+	"SDL_render.h"
+	"SDL_video.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\escudo protector\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_timer.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\escudo protector\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_version.h
+	"SDL_stdinc.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\escudo protector\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_locale.h
+	"SDL_stdinc.h"
+	"SDL_error.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790477542 c:\users\ludmi\onedrive\desktop\escudo protector\space-invader-\tp-topicos\sdl2\include\sdl2\sdl_misc.h
+	"SDL_stdinc.h"
+	"begin_code.h"
+	"close_code.h"
+
+1790540922 c:\users\ludmi\onedrive\desktop\escudo protector\space-invader-\tp-topicos\sdl_ttf\include\sdl2\sdl_ttf.h
+	"SDL.h"
+	"begin_code.h"
+	"close_code.h"
+
+1795474020 source:c:\users\ludmi\onedrive\desktop\escudo protector\space-invader-\tp-topicos\juego.c
+	<stdlib.h>
+	<stdio.h>
+	"Macros.h"
+	"Juego.h"
+	"Colision.h"
+	"Jugador.h"
+
+1795298454 c:\users\ludmi\onedrive\desktop\escudo protector\space-invader-\tp-topicos\juego.h
+	<SDL.h>
+	"Jugador.h"
+	"Enemigos.h"
+	"Proyectil.h"
+	"Barrera.h"
+	"Vector.h"
+
+1795298407 source:c:\users\ludmi\onedrive\desktop\escudo protector\space-invader-\tp-topicos\main.c
+	<stdio.h>
+	<stdlib.h>
+	<time.h>
+	<SDL.h>
+	"Jugador.h"
+	"Juego.h"
+	"Macros.h"
+	"Graficos.h"
+	"Enemigos.h"
+	"Proyectil.h"
+	"Barrera.h"
+
+1792200382 source:c:\users\ludmi\onedrive\desktop\escudo protector\space-invader-\tp-topicos\proyectil.c
+	<stdlib.h>
+	"Proyectil.h"
+	"Macros.h"
+
+1792450006 source:c:\users\ludmi\onedrive\desktop\escudo protector\space-invader-\tp-topicos\vector.c
+	<stdlib.h>
+	<string.h>
+	"Vector.h"
+
+1795474020 source:c:\users\ludmi\onedrive\desktop\escudo protector\space-invader-\tp-topicos\jugador.c
+	"Macros.h"
+	"Jugador.h"
+

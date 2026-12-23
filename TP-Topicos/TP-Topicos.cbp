@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_project_file>
+	<FileVersion major="1" minor="6" />
+	<Project>
+		<Option title="TP-Topicos" />
+		<Option pch_mode="2" />
+		<Option compiler="gcc" />
+		<Build>
+			<Target title="Debug">
+				<Option output="bin/Debug/TP-Topicos" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Debug/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-g" />
+				</Compiler>
+			</Target>
+			<Target title="Release">
+				<Option output="bin/Release/TP-Topicos" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Release/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-O2" />
+				</Compiler>
+				<Linker>
+					<Add option="-s" />
+				</Linker>
+			</Target>
+		</Build>
+		<Compiler>
+			<Add option="-Wall" />
+			<Add directory="SDL2/include/SDL2" />
+			<Add directory="sdl_ttf/include/SDL2" />
+		</Compiler>
+		<Linker>
+			<Add library="mingw32" />
+			<Add library="SDL2/lib/libSDL2main.a" />
+			<Add library="SDL2/lib/libSDL2.dll.a" />
+			<Add library="libSDL2_ttf.dll.a" />
+			<Add directory="SDL2/lib" />
+			<Add directory="sdl_ttf/lib" />
+		</Linker>
+		<ExtraCommands>
+			<Add after='cmd /c copy /Y &quot;$(PROJECT_DIR)SDL2\bin\SDL2.dll&quot; &quot;$(TARGET_OUTPUT_DIR)SDL2.dll&quot;' />
+			<Add after='cmd /c copy /Y &quot;$(PROJECT_DIR)sdl_ttf\bin\SDL2_ttf.dll&quot; &quot;$(TARGET_OUTPUT_DIR)SDL2_ttf.dll&quot;' />
+			<Add after='cmd /c copy /Y &quot;$(PROJECT_DIR)sdl_ttf\bin\libfreetype-6.dll&quot; &quot;$(TARGET_OUTPUT_DIR)libfreetype-6.dll&quot;' />
+			<Add after='cmd /c copy /Y &quot;$(PROJECT_DIR)sdl_ttf\bin\zlib1.dll&quot; &quot;$(TARGET_OUTPUT_DIR)zlib1.dll&quot;' />
+		</ExtraCommands>
+		<Unit filename="Barrera.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="Barrera.h" />
+		<Unit filename="Colision.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="Colision.h" />
+		<Unit filename="Enemigos.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="Enemigos.h" />
+		<Unit filename="Graficos.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="Graficos.h" />
+		<Unit filename="Juego.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="Juego.h" />
+		<Unit filename="Jugador.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="Jugador.h" />
+		<Unit filename="Macros.h" />
+		<Unit filename="Proyectil.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="Proyectil.h" />
+		<Unit filename="Vector.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="Vector.h" />
+		<Unit filename="main.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Extensions>
+			<lib_finder disable_auto="1" />
+		</Extensions>
+	</Project>
+</CodeBlocks_project_file>
